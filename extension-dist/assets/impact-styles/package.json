@@ -1,0 +1,44 @@
+{
+  "name": "@impactinc/frontend-theme-tokens",
+  "version": "1.7.2",
+  "description": "Frontend theme tokens exported from Figma",
+  "homepage": "https://github.com/ImpactInc/frontend/tree/main/packages/theme-tokens",
+  "bugs": {
+    "url": "https://github.com/ImpactInc/frontend/issues"
+  },
+  "files": [
+    "index.css",
+    "index.d.css",
+    "v2.css",
+    "v2.d.css",
+    "vnext-dark.css",
+    "vnext-dark.d.css",
+    "vnext-light.css",
+    "vnext-light.d.css",
+    "fonts.css",
+    "fonts.d.css",
+    "themes.css",
+    "themes.d.css"
+  ],
+  "main": "index.css",
+  "module": "index.css",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/ImpactInc/frontend.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "./build.sh && prettier ./themes.css --write",
+    "lint": "eslint ./ --quiet && prettier . -c",
+    "lint:local": "eslint ./ --fix"
+  },
+  "devDependencies": {
+    "@impactinc/frontend-eslint-config": "*"
+  },
+  "nx": {
+    "tags": [
+      "type:lib",
+      "scope:shared"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+}
+
+.root {
+    display: flex;
+    height: 70px;
+}
+
+.container {
+    display: inline-flex;
+    background: linear-gradient(90deg, #F77300 -12.45%, #EB0987 106.87%);
+    width: 230px;
+    padding: 12px 24px 12px 16px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.text {
+    color: #FFF;
+    font-family: "Sarabun", serif;
+    font-size: 14px;
+    font-style: normal;
+    line-height: 18px;
+}
+
+.closeButton {
+    position: fixed;
+    top: 1px;
+    right: 4px;
+    color: #FFF;
+
+    '&:hover': {
+        box-shadow: none
+    }
+}
+
+.impactIcon {
+    height: 38px;
+    width: 38px;
+    padding-left: 10px;
+}

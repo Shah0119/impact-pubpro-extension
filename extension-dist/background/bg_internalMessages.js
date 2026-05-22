@@ -1,0 +1,1 @@
+export const sendMessageToConsole=(e,s=active_tab)=>{chrome.tabs.sendMessage(s.id,{action:"printToConsole",runid:chrome.runtime.id,tabid:s.id,message:e})};

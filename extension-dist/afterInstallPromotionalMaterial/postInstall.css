@@ -1,0 +1,184 @@
+.body {
+    height: 100%;
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+.impactLogoHolder {
+    padding-top: 2.22rem;
+    padding-left: 3.61rem;
+}
+
+.textAndLogo {
+    padding-top: 6.88rem;
+    padding-left: 8.38rem;
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+}
+
+.impactLogo {
+    width: 6.2%;
+    height: 1.85rem;
+}
+
+.textAndDescription {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+.textDescription {
+    color: #2D3E50;
+    font-family: 'Mulish';
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.44rem;
+    width: 90%;
+    margin-top: 2%;
+}
+
+.bannerImage {
+    display: flex;
+    flex-direction: column;
+    margin-top: -6.67rem;
+    padding-left: 2%;
+    width: 50%;
+    align-items: center;
+}
+
+.bannerImg {
+    height: 22rem;
+}
+
+.youreSetText {
+    font-family: 'Mulish';
+    font-weight: 700;
+    font-size: 1.81rem;
+    background: linear-gradient(90deg, #238BDC 0%, #D73184 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+
+.imageAndDescription {
+    display: flex;
+    flex-direction: column;
+}
+
+.imageDescription {
+    width: 20.83rem;
+    padding-left: 0.69rem;
+    text-align: center;
+    font-family: 'Mulish';
+    color: #2D3E50;
+    font-size: 0.97rem;
+    word-wrap: break-word;
+}
+
+.threeSteps {
+    display: flex;
+    padding-top: 4.17rem;
+    justify-content: space-evenly;
+}
+
+.footerText {
+    display: flex;
+    width: 100%;
+    padding-top: 5%;
+    justify-content: center;
+}
+.heads-up-you {
+    width: 884px;
+    position: relative;
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 600;
+    font-family: Mulish;
+    color: #6c7784;
+    text-align: center;
+    display: inline-block;
+}
+
+
+@media screen and (max-device-width: 750px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .impactLogoHolder {
+        padding-top: 5px;
+        padding-left: 8px;
+    }
+
+    .impactLogo {
+        height: 80px;
+        width: 100px;
+    }
+
+    .textAndLogo {
+        flex-direction: column-reverse;
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .youreSetText {
+        font-size: 1.7rem;
+    }
+
+    .textAndDescription {
+        text-align: center;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .textDescription {
+        padding-top: 2%;
+        font-size: 1.2rem;
+        padding-left: 40px;
+        padding-right: 40px;
+        word-wrap: anywhere;
+        line-height: 22px;
+    }
+
+    .bannerImg {
+        height: 12.5rem;
+        align-self: baseline;
+    }
+
+    .bannerImage {
+        padding-right: 0;
+        width: 100%;
+        align-items: center;
+    }
+
+    .threeSteps {
+        flex-direction: column;
+        padding-left: 2%;
+        padding-right: 2%;
+        padding-top: 1rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .imageDescription {
+        width: 100%;
+    }
+
+    .heads-up-you {
+        font-size: 0.8rem;
+        font-weight: 400;
+    }
+
+}
+

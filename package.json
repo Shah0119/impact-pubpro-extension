@@ -1,0 +1,36 @@
+{
+  "name": "extension-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript automation for the Impact browser extension",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=chrome-extension",
+    "test:nosubid": "playwright test tests/e2e/linkGenerationWithoutSubId.spec.ts --project=chrome-extension",
+    "test:subid": "playwright test tests/e2e/linkGenerationWithSubId.spec.ts --project=chrome-extension",
+    "test:login": "playwright test tests/e2e/login.spec.ts --project=chrome-extension",
+    "test:headed": "playwright test --headed --project=chrome-extension",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:report": "npm run allure:generate && npm run allure:open",
+    "check:types": "tsc --noEmit",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "allure-commandline": "^2.40.0",
+    "allure-playwright": "^3.8.0",
+    "dotenv": "^17.4.2",
+    "eslint": "^8.57.1",
+    "eslint-plugin-playwright": "^2.10.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.5.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^7.2.0"
+  }
+}

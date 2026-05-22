@@ -1,0 +1,1 @@
+window.IMPACT_EXTENSION_INSTALLED = true;

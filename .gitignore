@@ -1,0 +1,23 @@
+
+# macOS metadata
+.DS_Store
+
+# Environment variables — never commit real credentials
+.env
+
+# Test input data and output results — keep real data local
+/test-results/
+tests/data/
+!tests/data/merchants.example.json
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Allure
+allure-results/
+allure-report/

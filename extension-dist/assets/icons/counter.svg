@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <circle cx="8" cy="8" r="8" fill="currentColor" />
+  <path
+    d="M3 7.06709L6.84568 4V5.46683C8.18937 5.59258 12.9702 6.42995 13 12C13 12 11.841 8.49104 6.84568 8.36217V10.1343L3 7.06709Z"
+    fill="var(--sq-surface)" />
+</svg>

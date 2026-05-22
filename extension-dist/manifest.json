@@ -1,0 +1,83 @@
+{
+  "short_name": "impact.com for Chrome",
+  "name": "impact.com for Chrome",
+  "description": "The impact.com Chrome extension is an essential tool for publishers and creators who use the impact.com platform.",
+  "version": "2.01.05",
+  "manifest_version": 3,
+  "minimum_chrome_version": "88",
+  "icons": {
+    "16": "assets/impact_logo_16.png",
+    "48": "assets/impact_logo_48.png",
+    "128": "assets/impact_logo_128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/impact_logo_16.png",
+      "24": "assets/impact_logo_24.png",
+      "32": "assets/impact_logo_32.png"
+    },
+    "default_title": "impact.com for Chrome"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "<all_urls>",
+        "http://localhost/*"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.gcp.srv-stage-impact.net/*",
+        "https://app.impact.com/*",
+        "http://localhost:12680/*"
+      ],
+      "exclude_matches": [
+        "*://*/login*"
+      ],
+      "js": [
+        "inject-to-impact-page.js"
+      ],
+      "world": "MAIN"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "index.html",
+        "notification.html",
+        "static/*",
+        "assets/*",
+        "env.json"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "use_dynamic_url": true
+    }
+  ],
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage",
+    "unlimitedStorage",
+    "scripting",
+    "sidePanel",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*",
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; script-src-elem 'self' 'unsafe-inline'"
+  }
+}

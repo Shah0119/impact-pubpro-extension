@@ -1,0 +1,6 @@
+<svg width="15px" height="15px" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="13" height="13" rx="6.5" fill="var(--sq-surface)" />
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M6.4935 0C2.9055 0 0 2.912 0 6.5C0 10.088 2.9055 13 6.4935 13C10.088 13 13 10.088 13 6.5C13 2.912 10.088 0 6.4935 0ZM7.15 8.45H5.85V9.75H7.15V8.45ZM7.15 3.25H5.85V7.15H7.15V3.25Z"
+    fill="currentColor" />
+</svg>

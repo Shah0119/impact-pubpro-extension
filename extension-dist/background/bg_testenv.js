@@ -1,0 +1,1 @@
+export function handleTestEnvironment(t,e,i,n,r){if(!0===t.testenv){const s=e!==i,a=!e||e.url!==i.url,d=t.whitelistedDomains.some(t=>i.url.startsWith(t));s&&a&&d&&(n("Starting the app",i),chrome.tabs.sendMessage(i.id,{action:"runAPP",runid:chrome.runtime.id,tabid:i.id,id:r(10)}))}};

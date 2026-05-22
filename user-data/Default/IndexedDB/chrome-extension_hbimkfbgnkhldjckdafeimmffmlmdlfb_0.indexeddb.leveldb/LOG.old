@@ -1,0 +1,14 @@
+2026/04/15-20:01:36.190 5bfa69 Reusing MANIFEST /Users/shahkhan/extension-automation/user-data/Default/IndexedDB/chrome-extension_hbimkfbgnkhldjckdafeimmffmlmdlfb_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/15-20:01:36.190 5bfa69 Recovering log #22
+2026/04/15-20:01:36.191 5bfa69 Reusing old log /Users/shahkhan/extension-automation/user-data/Default/IndexedDB/chrome-extension_hbimkfbgnkhldjckdafeimmffmlmdlfb_0.indexeddb.leveldb/000022.log 
+2026/04/15-20:01:36.191 5bfa69 Delete type=2 #20
+2026/04/15-20:01:36.197 5bfa49 Level-0 table #27: started
+2026/04/15-20:01:36.206 5bfa49 Level-0 table #27: 3030 bytes OK
+2026/04/15-20:01:36.207 5bfa49 Delete type=0 #22
+2026/04/15-20:01:36.208 5bfa49 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\xc8\x08\x00a\x00p\x00i\x00C\x00a\x00c\x00h\x00e' @ 1663 : 1
+2026/04/15-20:01:36.208 5bfa49 Compacting 1@0 + 1@1 files
+2026/04/15-20:01:36.212 5bfa49 Generated table #28@0: 64 keys, 1007 bytes
+2026/04/15-20:01:36.212 5bfa49 Compacted 1@0 + 1@1 files => 1007 bytes
+2026/04/15-20:01:36.213 5bfa49 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/15-20:01:36.214 5bfa49 Delete type=2 #27
+2026/04/15-20:01:36.214 5bfa49 Manual compaction at level-0 from '\x00\x08\x00\x00\xc8\x08\x00a\x00p\x00i\x00C\x00a\x00c\x00h\x00e' @ 1663 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)
